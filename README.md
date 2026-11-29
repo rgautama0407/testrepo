@@ -8,3 +8,4 @@ local
 remote
 two
 three
+fice
